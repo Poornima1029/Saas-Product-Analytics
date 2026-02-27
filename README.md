@@ -174,8 +174,8 @@ Export structured reports
 Provide decision-support insights
 
 🚀 How to Run Locally
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/Poornima1029/Saas-Product-Analytics
+cd Saas-Product-Analytics
 pip install -r requirements.txt
 streamlit run app.py
 📂 Expected Dataset Fields
